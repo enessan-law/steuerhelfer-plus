@@ -1,0 +1,4 @@
+[build]
+  base = "steuertracker"
+  command = "npm run build"
+  publish = "dist"
